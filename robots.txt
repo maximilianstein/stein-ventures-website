@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.stein-ventures.com/sitemap.xml
+
+# Zusammenfassung für KI-Crawler: https://www.stein-ventures.com/llms.txt

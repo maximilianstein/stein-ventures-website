@@ -1,0 +1,44 @@
+# Stein Ventures GmbH
+
+> Familiengeführte Beteiligungsgesellschaft mit Sitz in Georgsmarienhütte bei Osnabrück (Deutschland). Stein Ventures baut, hält und entwickelt Geschäftsmodelle. Schwerpunkte: Software/SaaS, CO2-Handel, Handwerk und Immobilien.
+
+Die Website ist zweisprachig (Deutsch und Englisch). Beide Sprachfassungen stehen im HTML jeder Seite;
+deutscher Text in `<span class="de">`, englischer Text in `<span class="en">`.
+
+## Unternehmensdaten
+
+- Firma: Stein Ventures GmbH
+- Anschrift: Dröper 5, 49124 Georgsmarienhütte, Deutschland
+- Geschäftsführer: Maximilian Stein
+- E-Mail: m.stein@stein-ventures.com
+- Telefon: +49 541 96238782
+- Registergericht: Amtsgericht Osnabrück, HRB 215300
+- USt-IdNr.: DE335622698
+- LinkedIn: https://www.linkedin.com/company/steinventures/
+
+## Beteiligungen
+
+- [mint software GmbH](https://www.mmmint.ai): Software, SaaS-Plattform. Hoch skalierbare SaaS-Plattform für den Automotive-Bereich. Modulare KI-Applikationen und Projektgeschäft.
+- [mint future GmbH](https://www.wirkaufendeinethg.de): CO2-Handel, Trading-Plattform. White-Label-Infrastruktur für Vermarktung und Akquise von THG-Quoten aus dem Bereich Elektromobilität. Quote as a Service für Versicherungen, Energieversorger und Multiplikatoren.
+- [Restemeier GmbH](https://www.restemeier.de): Handwerk, Reparaturbetrieb. Familiengeführte Mehrmarkenwerkstatt mit Sitz in Osnabrück. Tesla Approved Bodyshop.
+- ON Vermögensverwaltungs GmbH: Immobilien, Beteiligungsvehikel. Vermögensverwaltende Gesellschaft zum Halten und Entwickeln von Gewerbeimmobilien mit Schwerpunkt auf Glücksspiel- und Sportwettlizenzen in Bünde.
+
+## Seiten
+
+- [Startseite](https://www.stein-ventures.com/): Positionierung der Beteiligungsgesellschaft.
+- [Portfolio](https://www.stein-ventures.com/portfolio.html): Alle Beteiligungen mit Sektor, Rolle und Kurzbeschreibung.
+- [Immobilien](https://www.stein-ventures.com/immobilien.html): Aktuelle Objekte aus dem Bestand, die zum Verkauf stehen.
+- [Kontakt](https://www.stein-ventures.com/kontakt.html): Kontaktaufnahme per E-Mail.
+- [Impressum](https://www.stein-ventures.com/impressum.html): Pflichtangaben nach § 5 DDG.
+- [Datenschutz](https://www.stein-ventures.com/datenschutz.html): Datenschutzerklärung nach DSGVO.
+
+## Anfragen
+
+- Beteiligungen: Stein Ventures investiert früh in Unternehmen aus den Bereichen SaaS, Plattform, Automotive und Handwerk. Kontakt über m.stein@stein-ventures.com.
+- Immobilien: Stein Ventures ist laufend am Zukauf von Immobilien interessiert und prüft Objekte diskret und unverbindlich.
+
+## Hinweise
+
+- Angaben zu Immobilienpreisen auf dieser Website sind unverbindlich und stellen keine Wertermittlung dar.
+- Diese Website enthält keine Anlageberatung und kein öffentliches Angebot von Wertpapieren.
+- Maßgeblich sind stets die Angaben im Impressum.
