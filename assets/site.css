@@ -24,7 +24,7 @@
   --cta-tint:rgba(255,111,97,.13);
   --field-gain:1;
   --field-ink:#b6dfed;
-  --pad:clamp(20px,3.6vw,56px);
+  --pad:clamp(20px,3.6vw,3.5rem);
   --sans:'Hanken Grotesk','Avenir Next','Helvetica Neue',Arial,sans-serif;
   --mono:'Geist Mono','SF Mono',Menlo,Consolas,monospace;
   color-scheme:dark;
@@ -83,11 +83,11 @@ html.lang-en .en{display:revert}
 .lang button[aria-pressed="true"]{color:var(--ink)}
 .lang button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .lang i{font-style:normal;color:var(--ink-faint)}
-.icon-link{width:38px;height:38px;display:grid;place-items:center;border:1px solid var(--ink-faint);
+.icon-link{width:2.375rem;height:2.375rem;display:grid;place-items:center;border:1px solid var(--ink-faint);
   border-radius:50%;text-decoration:none;font-weight:700;font-size:.86rem;letter-spacing:-.02em;
   transition:border-color .18s,color .18s}
 .icon-link:hover{border-color:var(--accent);color:var(--accent)}
-.icon-link svg{width:16px;height:16px}
+.icon-link svg{width:1rem;height:1rem}
 
 /* Einleitung */
 .kicker{margin:0 0 14px;color:var(--accent-ink)}
@@ -259,6 +259,34 @@ sub{font-size:.72em;line-height:0;vertical-align:baseline;position:relative;bott
   .rows--estate .facts{grid-column:1 / -1;grid-row:auto;margin-top:0;grid-template-columns:repeat(3,auto);justify-content:start;column-gap:22px}
   .rows--estate .price{grid-column:1;justify-self:start}
   .rows--estate .row > .btn{grid-column:2;justify-self:end}
+}
+
+/* Touch-Geraete: der obere Rand laeuft in die Farbe der Browser-Statusleiste aus
+   (iOS faerbt sie nach dem body-Hintergrund), Tippflaechen mindestens 44px */
+@media (hover:none) and (pointer:coarse){
+  .bg{background:linear-gradient(var(--bg-bottom),transparent 150px),
+                 radial-gradient(70% 55% at var(--glow-x) -5%,var(--glow),transparent 70%),
+                 linear-gradient(var(--bg-top),var(--bg-bottom))}
+  .shell{padding-bottom:max(var(--pad),env(safe-area-inset-bottom,0px))}
+  .nav a{padding:14px 0;margin-block:-8px}
+  .lang button{padding:14px 10px;margin:-8px -5px}
+  .icon-link{position:relative}
+  .icon-link::after{content:"";position:absolute;inset:-4px;border-radius:50%}
+  .foot a{display:inline-block;padding:14px 0;margin-block:-14px}
+}
+@media (max-width:900px){
+  .facts dt{font-size:.66rem;letter-spacing:.14em}
+}
+/* Sehr schmale Telefone */
+@media (max-width:380px){
+  .rows--estate .facts{column-gap:10px}
+  .facts dt{letter-spacing:.1em}
+  .price{font-size:1.3rem}
+  .rows--estate .row > .btn{padding:10px 16px;font-size:.9rem}
+}
+/* Sehr grosse Bildschirme: alles waechst proportional mit */
+@media (min-width:1921px){
+  html{font-size:clamp(16px,.8333vw,26px)}
 }
 
 /* Seitenwechsel: Kopf bleibt stehen, Inhalt wechselt */
