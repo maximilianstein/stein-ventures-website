@@ -11,7 +11,7 @@ deutscher Text in `<span class="de">`, englischer Text in `<span class="en">`.
 - Anschrift: Dröper 5, 49124 Georgsmarienhütte, Deutschland
 - Geschäftsführer: Maximilian Stein
 - E-Mail: m.stein@stein-ventures.com
-- Telefon: +49 541 96238782
+- Telefon: +49 541 96328782
 - Registergericht: Amtsgericht Osnabrück, HRB 215300
 - USt-IdNr.: DE335622698
 - LinkedIn: https://www.linkedin.com/company/steinventures/
