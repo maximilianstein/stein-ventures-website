@@ -15,13 +15,14 @@ und http://localhost:8080 aufrufen.
 
 - `index.html` und die weiteren Seiten im Hauptordner
 - `assets/site.css` Gestaltung, Farben stehen oben als Variablen
-- `assets/site.js` Sprachumschalter und Hintergrundanimation
+- `en/` englische Fassung aller Seiten
+- `assets/site.js` Hintergrundanimation und Effekte
 - `assets/fonts/` Schriften, lokal ausgeliefert (kein Google Fonts)
 - `llms.txt`, `robots.txt`, `sitemap.xml`, `CNAME`
 
 ## Texte ändern
 
-Jeder Text steht zweimal im HTML: `<span class="de">…</span><span class="en">…</span>`.
+Jede Seite gibt es zweimal: deutsch im Hauptordner, englisch unter `en/`.
 Bei Änderungen immer beide Fassungen anpassen und `llms.txt` nachziehen.
 
 ## Veröffentlichen mit GitHub Pages

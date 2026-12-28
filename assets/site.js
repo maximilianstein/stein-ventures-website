@@ -2,21 +2,6 @@
   'use strict';
   var root = document.documentElement;
 
-  /* Sprache */
-  function setLang(l) {
-    root.lang = l;
-    root.classList.toggle('lang-en', l === 'en');
-    var b = document.querySelectorAll('.lang button');
-    for (var i = 0; i < b.length; i++) b[i].setAttribute('aria-pressed', String(b[i].dataset.lang === l));
-  }
-  setLang(root.classList.contains('lang-en') ? 'en' : 'de');
-  document.addEventListener('click', function (e) {
-    var b = e.target.closest && e.target.closest('.lang button');
-    if (!b) return;
-    setLang(b.dataset.lang);
-    try { localStorage.setItem('stein-lang', b.dataset.lang); } catch (err) {}
-  });
-
   /* Leuchten unter dem Mauszeiger */
   var cur = document.querySelector('.cursor');
   if (cur && window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches) {

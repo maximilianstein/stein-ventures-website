@@ -2,8 +2,8 @@
 
 > Familiengeführte Beteiligungsgesellschaft mit Sitz in Georgsmarienhütte bei Osnabrück (Deutschland). Stein Ventures baut, hält und entwickelt Geschäftsmodelle. Schwerpunkte: Software/SaaS, CO2-Handel, Handwerk und Immobilien.
 
-Die Website ist zweisprachig (Deutsch und Englisch). Beide Sprachfassungen stehen im HTML jeder Seite;
-deutscher Text in `<span class="de">`, englischer Text in `<span class="en">`.
+Die Website ist zweisprachig. Die deutsche Fassung liegt im Hauptverzeichnis, die englische unter `/en/`
+mit denselben Dateinamen.
 
 ## Unternehmensdaten
 
